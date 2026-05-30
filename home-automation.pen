@@ -1,0 +1,1644 @@
+{
+  "version": "2.13",
+  "children": [
+    {
+      "type": "frame",
+      "id": "w7DzJt",
+      "x": 880,
+      "y": 0,
+      "name": "component/StatusBar",
+      "reusable": true,
+      "width": 393,
+      "height": 62,
+      "fill": "$bg",
+      "padding": [
+        0,
+        32
+      ],
+      "justifyContent": "space_between",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "text",
+          "id": "d3d0K",
+          "name": "Time",
+          "fill": "$text",
+          "content": "9:41",
+          "fontFamily": "$font-body",
+          "fontSize": 16,
+          "fontWeight": "600"
+        },
+        {
+          "type": "frame",
+          "id": "gyoIX",
+          "name": "Indicators",
+          "gap": 7,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon",
+              "id": "U4J5Np",
+              "name": "Signal",
+              "width": 18,
+              "height": 18,
+              "icon": "signal_cellular_alt",
+              "library": "Material Symbols Rounded",
+              "fill": "$text"
+            },
+            {
+              "type": "icon",
+              "id": "OdNwp",
+              "name": "Wifi",
+              "width": 18,
+              "height": 18,
+              "icon": "wifi",
+              "library": "Material Symbols Rounded",
+              "fill": "$text"
+            },
+            {
+              "type": "icon",
+              "id": "nsIO0",
+              "name": "Battery",
+              "width": 22,
+              "height": 22,
+              "icon": "battery_full",
+              "library": "Material Symbols Rounded",
+              "fill": "$text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "RZZIW",
+      "x": 1353,
+      "y": 0,
+      "name": "component/TabBar",
+      "reusable": true,
+      "width": 393,
+      "height": 88,
+      "fill": "#00000000",
+      "padding": [
+        0,
+        16,
+        12,
+        16
+      ],
+      "alignItems": "end",
+      "children": [
+        {
+          "type": "frame",
+          "id": "tNXe5",
+          "name": "Capsule",
+          "width": "fill_container",
+          "height": 64,
+          "fill": "#1C1F28E0",
+          "cornerRadius": 32,
+          "effect": [
+            {
+              "type": "background_blur",
+              "radius": 24
+            },
+            {
+              "type": "shadow",
+              "shadowType": "outer",
+              "color": "#00000055",
+              "offset": {
+                "x": 0,
+                "y": 6
+              },
+              "blur": 20
+            }
+          ],
+          "gap": 2,
+          "padding": 6,
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "H1MxX",
+              "name": "HomeTab",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$accent-dim",
+              "cornerRadius": 26,
+              "layout": "vertical",
+              "gap": 3,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "J75gx",
+                  "name": "HomeIcon",
+                  "width": 23,
+                  "height": 23,
+                  "icon": "home",
+                  "library": "Material Symbols Rounded",
+                  "fill": "$accent"
+                },
+                {
+                  "type": "text",
+                  "id": "MJVKS",
+                  "name": "HomeLabel",
+                  "fill": "$accent",
+                  "content": "Home",
+                  "fontFamily": "$font-body",
+                  "fontSize": 10,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ruxUs",
+              "name": "RoomsTab",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "#00000000",
+              "cornerRadius": 26,
+              "layout": "vertical",
+              "gap": 3,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "rc712",
+                  "name": "RoomsIcon",
+                  "width": 23,
+                  "height": 23,
+                  "icon": "grid_view",
+                  "library": "Material Symbols Rounded",
+                  "fill": "$text-2"
+                },
+                {
+                  "type": "text",
+                  "id": "fqpBU",
+                  "name": "RoomsLabel",
+                  "fill": "$text-2",
+                  "content": "Rooms",
+                  "fontFamily": "$font-body",
+                  "fontSize": 10,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Tkicl",
+              "name": "ScenesTab",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "#00000000",
+              "cornerRadius": 26,
+              "layout": "vertical",
+              "gap": 3,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "K49ZC",
+                  "name": "ScenesIcon",
+                  "width": 23,
+                  "height": 23,
+                  "icon": "palette",
+                  "library": "Material Symbols Rounded",
+                  "fill": "$text-2"
+                },
+                {
+                  "type": "text",
+                  "id": "e88td",
+                  "name": "ScenesLabel",
+                  "fill": "$text-2",
+                  "content": "Scenes",
+                  "fontFamily": "$font-body",
+                  "fontSize": 10,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "mZ7L9",
+              "name": "AutoTab",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "#00000000",
+              "cornerRadius": 26,
+              "layout": "vertical",
+              "gap": 3,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "deEHT",
+                  "name": "AutoIcon",
+                  "width": 23,
+                  "height": 23,
+                  "icon": "bolt",
+                  "library": "Material Symbols Rounded",
+                  "fill": "$text-2"
+                },
+                {
+                  "type": "text",
+                  "id": "w6DKER",
+                  "name": "AutoLabel",
+                  "fill": "$text-2",
+                  "content": "Auto",
+                  "fontFamily": "$font-body",
+                  "fontSize": 10,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "T3TTnn",
+              "name": "SettingsTab",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "#00000000",
+              "cornerRadius": 26,
+              "layout": "vertical",
+              "gap": 3,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "LnWWJ",
+                  "name": "SettingsIcon",
+                  "width": 23,
+                  "height": 23,
+                  "icon": "tune",
+                  "library": "Material Symbols Rounded",
+                  "fill": "$text-2"
+                },
+                {
+                  "type": "text",
+                  "id": "q68yJ",
+                  "name": "SettingsLabel",
+                  "fill": "$text-2",
+                  "content": "Settings",
+                  "fontFamily": "$font-body",
+                  "fontSize": 10,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "F1a3xc",
+      "x": 1826,
+      "y": 0,
+      "name": "component/SceneCard",
+      "reusable": true,
+      "width": 120,
+      "height": 120,
+      "fill": "$surface",
+      "cornerRadius": 20,
+      "layout": "vertical",
+      "padding": 16,
+      "justifyContent": "space_between",
+      "children": [
+        {
+          "type": "frame",
+          "id": "sjVPF",
+          "name": "Badge",
+          "width": 40,
+          "height": 40,
+          "fill": "$surface-2",
+          "cornerRadius": 20,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon",
+              "id": "Ik3qE",
+              "name": "SceneIcon",
+              "width": 22,
+              "height": 22,
+              "icon": "wb_sunny",
+              "library": "Material Symbols Rounded",
+              "fill": "$accent"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "lcokY",
+          "name": "Text",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 2,
+          "children": [
+            {
+              "type": "text",
+              "id": "q7VgT",
+              "name": "SceneName",
+              "fill": "$text",
+              "content": "Morning",
+              "fontFamily": "$font-head",
+              "fontSize": 15,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "n6Jf1",
+              "name": "SceneMeta",
+              "fill": "$text-muted",
+              "content": "8 devices",
+              "fontFamily": "$font-body",
+              "fontSize": 11,
+              "fontWeight": "500"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "xzao1",
+      "x": 2026,
+      "y": 0,
+      "name": "component/ControlTile",
+      "reusable": true,
+      "width": 170,
+      "height": 122,
+      "fill": "$surface",
+      "cornerRadius": 20,
+      "layout": "vertical",
+      "padding": 16,
+      "justifyContent": "space_between",
+      "children": [
+        {
+          "type": "frame",
+          "id": "R4DsTY",
+          "name": "Top",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "type": "frame",
+              "id": "a4iddD",
+              "name": "IconBadge",
+              "width": 42,
+              "height": 42,
+              "fill": "$accent",
+              "cornerRadius": 21,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "M3NWly",
+                  "name": "TileIcon",
+                  "width": 23,
+                  "height": 23,
+                  "icon": "lightbulb",
+                  "library": "Material Symbols Rounded",
+                  "fill": "$on-accent"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Ooq0c",
+              "name": "Toggle",
+              "width": 46,
+              "height": 28,
+              "fill": "$accent",
+              "cornerRadius": 14,
+              "padding": 3,
+              "justifyContent": "end",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "XUxKj",
+                  "name": "Knob",
+                  "fill": "#FFFFFF",
+                  "width": 22,
+                  "height": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "U4qGrP",
+          "name": "Info",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 2,
+          "children": [
+            {
+              "type": "text",
+              "id": "o6LNSN",
+              "name": "TileName",
+              "fill": "$text",
+              "content": "Ceiling Light",
+              "fontFamily": "$font-head",
+              "fontSize": 15,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "UTZeq",
+              "name": "TileStatus",
+              "fill": "$text-2",
+              "content": "On · 80%",
+              "fontFamily": "$font-body",
+              "fontSize": 12,
+              "fontWeight": "500"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "GIYLK",
+      "x": 2316,
+      "y": 0,
+      "name": "Screen/Home",
+      "clip": true,
+      "width": 393,
+      "height": 852,
+      "fill": "$bg",
+      "layout": "vertical",
+      "children": [
+        {
+          "id": "f3ei1",
+          "type": "ref",
+          "ref": "w7DzJt",
+          "name": "StatusBar",
+          "width": "fill_container"
+        },
+        {
+          "type": "frame",
+          "id": "OlDpT",
+          "name": "Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": 26,
+          "padding": [
+            8,
+            20,
+            20,
+            20
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "lyJaN",
+              "name": "Header",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "CSIUi",
+                  "name": "Greeting",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "P8V6j8",
+                      "name": "Hello",
+                      "fill": "$text-2",
+                      "content": "Good morning, Brent",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "xTGlV",
+                      "name": "HomeName",
+                      "fill": "$text",
+                      "content": "Brentwood House",
+                      "fontFamily": "$font-head",
+                      "fontSize": 27,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "S9gs8",
+                  "name": "Avatar",
+                  "width": 44,
+                  "height": 44,
+                  "fill": "$surface-2",
+                  "cornerRadius": 22,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "g56x5",
+                      "name": "AvatarIcon",
+                      "width": 22,
+                      "height": 22,
+                      "icon": "notifications",
+                      "library": "Material Symbols Rounded",
+                      "fill": "$text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "c7ks9i",
+              "name": "StatusRow",
+              "width": "fill_container",
+              "gap": 10,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "W0qGky",
+                  "name": "72°FChip",
+                  "fill": "$surface",
+                  "cornerRadius": 9999,
+                  "gap": 6,
+                  "padding": [
+                    8,
+                    13
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "FRT8o",
+                      "name": "ChipIcon",
+                      "width": 16,
+                      "height": 16,
+                      "icon": "thermostat",
+                      "library": "Material Symbols Rounded",
+                      "fill": "$accent"
+                    },
+                    {
+                      "type": "text",
+                      "id": "W1coA",
+                      "name": "ChipLabel",
+                      "fill": "$text",
+                      "content": "72°F",
+                      "fontFamily": "$font-body",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "bEKMn",
+                  "name": "All lockedChip",
+                  "fill": "$surface",
+                  "cornerRadius": 9999,
+                  "gap": 6,
+                  "padding": [
+                    8,
+                    13
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "f2TQYW",
+                      "name": "ChipIcon",
+                      "width": 16,
+                      "height": 16,
+                      "icon": "lock",
+                      "library": "Material Symbols Rounded",
+                      "fill": "$success"
+                    },
+                    {
+                      "type": "text",
+                      "id": "c9Kox",
+                      "name": "ChipLabel",
+                      "fill": "$text",
+                      "content": "All locked",
+                      "fontFamily": "$font-body",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Hejev",
+                  "name": "Armed: HomeChip",
+                  "fill": "$surface",
+                  "cornerRadius": 9999,
+                  "gap": 6,
+                  "padding": [
+                    8,
+                    13
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "e72orW",
+                      "name": "ChipIcon",
+                      "width": 16,
+                      "height": 16,
+                      "icon": "security",
+                      "library": "Material Symbols Rounded",
+                      "fill": "$ha"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Gah8m",
+                      "name": "ChipLabel",
+                      "fill": "$text",
+                      "content": "Armed: Home",
+                      "fontFamily": "$font-body",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "iGnos",
+              "name": "ScenesHead",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "N1pkXX",
+                  "name": "ScenesTitle",
+                  "fill": "$text",
+                  "content": "Scenes",
+                  "fontFamily": "$font-head",
+                  "fontSize": 18,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "iI9W1",
+                  "name": "ScenesAll",
+                  "fill": "$accent",
+                  "content": "All",
+                  "fontFamily": "$font-body",
+                  "fontSize": 13,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "LC5Fx",
+              "name": "ScenesRow",
+              "width": "fill_container",
+              "gap": 12,
+              "children": [
+                {
+                  "id": "uT37l",
+                  "type": "ref",
+                  "ref": "F1a3xc",
+                  "name": "MorningScene",
+                  "width": "fill_container",
+                  "height": 112,
+                  "descendants": {
+                    "sjVPF": {
+                      "fill": "$accent"
+                    },
+                    "Ik3qE": {
+                      "icon": "wb_sunny",
+                      "fill": "$on-accent"
+                    },
+                    "q7VgT": {
+                      "content": "Morning"
+                    },
+                    "n6Jf1": {
+                      "content": "8 devices",
+                      "fill": "$accent"
+                    }
+                  }
+                },
+                {
+                  "id": "Fnmt2",
+                  "type": "ref",
+                  "ref": "F1a3xc",
+                  "name": "AwayScene",
+                  "width": "fill_container",
+                  "height": 112,
+                  "descendants": {
+                    "sjVPF": {
+                      "fill": "$surface-2"
+                    },
+                    "Ik3qE": {
+                      "icon": "logout",
+                      "fill": "$accent"
+                    },
+                    "q7VgT": {
+                      "content": "Away"
+                    },
+                    "n6Jf1": {
+                      "content": "Arms home",
+                      "fill": "$text-muted"
+                    }
+                  }
+                },
+                {
+                  "id": "P2af6",
+                  "type": "ref",
+                  "ref": "F1a3xc",
+                  "name": "MovieScene",
+                  "width": "fill_container",
+                  "height": 112,
+                  "descendants": {
+                    "sjVPF": {
+                      "fill": "$surface-2"
+                    },
+                    "Ik3qE": {
+                      "icon": "movie",
+                      "fill": "$accent"
+                    },
+                    "q7VgT": {
+                      "content": "Movie"
+                    },
+                    "n6Jf1": {
+                      "content": "Living room",
+                      "fill": "$text-muted"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "h0FZNQ",
+              "name": "FavHead",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "n7SbJi",
+                  "name": "FavTitle",
+                  "fill": "$text",
+                  "content": "Favorites",
+                  "fontFamily": "$font-head",
+                  "fontSize": 18,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "c2PKM",
+                  "name": "Customize",
+                  "gap": 5,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "e1cabz",
+                      "name": "EditIcon",
+                      "width": 15,
+                      "height": 15,
+                      "icon": "tune",
+                      "library": "Material Symbols Rounded",
+                      "fill": "$accent"
+                    },
+                    {
+                      "type": "text",
+                      "id": "SYMe3",
+                      "name": "CustomLabel",
+                      "fill": "$accent",
+                      "content": "Customize",
+                      "fontFamily": "$font-body",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "zU2FU",
+              "name": "FavGrid",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "i5RXFt",
+                  "name": "Row1",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "id": "ZbGkm",
+                      "type": "ref",
+                      "ref": "xzao1",
+                      "name": "Ceiling Light",
+                      "width": "fill_container",
+                      "descendants": {
+                        "M3NWly": {
+                          "icon": "lightbulb"
+                        },
+                        "o6LNSN": {
+                          "content": "Ceiling Light"
+                        },
+                        "UTZeq": {
+                          "content": "On · 80%"
+                        }
+                      }
+                    },
+                    {
+                      "id": "ftxm9",
+                      "type": "ref",
+                      "ref": "xzao1",
+                      "name": "Thermostat",
+                      "width": "fill_container",
+                      "descendants": {
+                        "M3NWly": {
+                          "icon": "device_thermostat"
+                        },
+                        "Ooq0c": {
+                          "type": "frame",
+                          "id": "x8G3L",
+                          "name": "ValuePill",
+                          "fill": "$surface-2",
+                          "cornerRadius": 14,
+                          "padding": [
+                            6,
+                            11
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "d58B1",
+                              "name": "ValueText",
+                              "fill": "$accent",
+                              "content": "72°",
+                              "fontFamily": "$font-data",
+                              "fontSize": 14,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        "o6LNSN": {
+                          "content": "Thermostat"
+                        },
+                        "UTZeq": {
+                          "content": "Heating to 72°"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Wkj3U",
+                  "name": "Row2",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "id": "nToyJ",
+                      "type": "ref",
+                      "ref": "xzao1",
+                      "name": "Front Door",
+                      "width": "fill_container",
+                      "descendants": {
+                        "a4iddD": {
+                          "fill": "$surface-2"
+                        },
+                        "M3NWly": {
+                          "icon": "lock",
+                          "fill": "$success"
+                        },
+                        "Ooq0c": {
+                          "type": "frame",
+                          "id": "O9jGT",
+                          "name": "LockPill",
+                          "width": 30,
+                          "height": 30,
+                          "fill": "$surface-2",
+                          "cornerRadius": 15,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "jGxud",
+                              "name": "LockIcon",
+                              "width": 16,
+                              "height": 16,
+                              "icon": "lock",
+                              "library": "Material Symbols Rounded",
+                              "fill": "$success"
+                            }
+                          ]
+                        },
+                        "o6LNSN": {
+                          "content": "Front Door"
+                        },
+                        "UTZeq": {
+                          "content": "Locked",
+                          "fill": "$success"
+                        }
+                      }
+                    },
+                    {
+                      "id": "q9zHQa",
+                      "type": "ref",
+                      "ref": "xzao1",
+                      "name": "Speakers",
+                      "width": "fill_container",
+                      "descendants": {
+                        "M3NWly": {
+                          "icon": "speaker"
+                        },
+                        "o6LNSN": {
+                          "content": "Speakers"
+                        },
+                        "UTZeq": {
+                          "content": "Playing · Jazz"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LwRAk",
+                  "name": "Row3",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "id": "ZxU0Z",
+                      "type": "ref",
+                      "ref": "xzao1",
+                      "name": "Coffee Maker",
+                      "width": "fill_container",
+                      "descendants": {
+                        "a4iddD": {
+                          "fill": "$surface-2"
+                        },
+                        "M3NWly": {
+                          "icon": "coffee_maker",
+                          "fill": "$text-2"
+                        },
+                        "Ooq0c": {
+                          "fill": "$surface-3",
+                          "justifyContent": "start"
+                        },
+                        "XUxKj": {
+                          "fill": "$text-muted"
+                        },
+                        "o6LNSN": {
+                          "content": "Coffee Maker"
+                        },
+                        "UTZeq": {
+                          "content": "Off",
+                          "fill": "$text-muted"
+                        }
+                      }
+                    },
+                    {
+                      "id": "k4tdrh",
+                      "type": "ref",
+                      "ref": "xzao1",
+                      "name": "Bedroom Fan",
+                      "width": "fill_container",
+                      "descendants": {
+                        "a4iddD": {
+                          "fill": "$surface-2"
+                        },
+                        "M3NWly": {
+                          "icon": "mode_fan",
+                          "fill": "$text-2"
+                        },
+                        "Ooq0c": {
+                          "fill": "$surface-3",
+                          "justifyContent": "start"
+                        },
+                        "XUxKj": {
+                          "fill": "$text-muted"
+                        },
+                        "o6LNSN": {
+                          "content": "Bedroom Fan"
+                        },
+                        "UTZeq": {
+                          "content": "Off",
+                          "fill": "$text-muted"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "G9DM1v",
+          "type": "ref",
+          "ref": "RZZIW",
+          "name": "TabBar",
+          "width": "fill_container"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "m2qLk",
+      "x": 2829,
+      "y": 0,
+      "name": "Screen/DeviceLight",
+      "clip": true,
+      "width": 393,
+      "height": 852,
+      "fill": "$bg",
+      "layout": "vertical",
+      "children": [
+        {
+          "id": "pIezX",
+          "type": "ref",
+          "ref": "w7DzJt",
+          "name": "StatusBar",
+          "width": "fill_container"
+        },
+        {
+          "type": "frame",
+          "id": "LLuf8",
+          "name": "NavBar",
+          "width": "fill_container",
+          "padding": [
+            6,
+            20,
+            10,
+            20
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "uxi1b",
+              "name": "arrow_backBtn",
+              "width": 42,
+              "height": 42,
+              "fill": "$surface",
+              "cornerRadius": 21,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "GnhpJ",
+                  "name": "I",
+                  "width": 22,
+                  "height": 22,
+                  "icon": "arrow_back",
+                  "library": "Material Symbols Rounded",
+                  "fill": "$text"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "uRk9j",
+              "name": "NavTitle",
+              "layout": "vertical",
+              "gap": 1,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "eRl8a",
+                  "name": "T",
+                  "fill": "$text",
+                  "content": "Ceiling Light",
+                  "fontFamily": "$font-head",
+                  "fontSize": 17,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "Asedf",
+                  "name": "S",
+                  "fill": "$text-2",
+                  "content": "Living Room · Home Assistant",
+                  "fontFamily": "$font-body",
+                  "fontSize": 12,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "hpUYU",
+              "name": "more_horizBtn",
+              "width": 42,
+              "height": 42,
+              "fill": "$surface",
+              "cornerRadius": 21,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "dxaJp",
+                  "name": "I",
+                  "width": 22,
+                  "height": 22,
+                  "icon": "more_horiz",
+                  "library": "Material Symbols Rounded",
+                  "fill": "$text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "uBN41",
+          "name": "Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": 22,
+          "padding": [
+            14,
+            20,
+            20,
+            20
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "lKMPi",
+              "name": "Slider",
+              "clip": true,
+              "width": 160,
+              "height": 300,
+              "fill": "$surface-2",
+              "cornerRadius": 30,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "zPubP",
+                  "x": 0,
+                  "y": 60,
+                  "name": "Fill",
+                  "fill": "$accent",
+                  "width": 160,
+                  "height": 240
+                },
+                {
+                  "type": "frame",
+                  "id": "tAiNj",
+                  "layoutPosition": "absolute",
+                  "x": 0,
+                  "y": 200,
+                  "name": "SContent",
+                  "width": 160,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "sR58I",
+                      "name": "Bulb",
+                      "width": 34,
+                      "height": 34,
+                      "icon": "lightbulb",
+                      "library": "Material Symbols Rounded",
+                      "fill": "$on-accent"
+                    },
+                    {
+                      "type": "text",
+                      "id": "F1HWyU",
+                      "name": "Pct",
+                      "fill": "$on-accent",
+                      "content": "80%",
+                      "fontFamily": "$font-data",
+                      "fontSize": 30,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "TlEuG",
+              "name": "CTHead",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "fYv5H",
+                  "name": "L",
+                  "fill": "$text-2",
+                  "content": "Color temperature",
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "g6ozD",
+                  "name": "V",
+                  "fill": "$text",
+                  "content": "2700K",
+                  "fontFamily": "$font-data",
+                  "fontSize": 13,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "NsPc7",
+              "name": "CTBar",
+              "clip": true,
+              "width": "fill_container",
+              "height": 18,
+              "cornerRadius": 9,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "odCkm",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Grad",
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 90,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#FFB259",
+                        "position": 0
+                      },
+                      {
+                        "color": "#FFF4E6",
+                        "position": 0.5
+                      },
+                      {
+                        "color": "#AFCBFF",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "width": 353,
+                  "height": 18
+                },
+                {
+                  "type": "ellipse",
+                  "id": "PyeWR",
+                  "layoutPosition": "absolute",
+                  "x": 96,
+                  "y": -3,
+                  "name": "Handle",
+                  "fill": "#FFFFFF",
+                  "width": 24,
+                  "height": 24,
+                  "stroke": "#00000033",
+                  "strokeWidth": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "B4PP5",
+              "name": "Swatches",
+              "width": "fill_container",
+              "gap": 12,
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "f6wEvw",
+                  "name": "Sw",
+                  "fill": "#FFD9A0",
+                  "width": 40,
+                  "height": 40,
+                  "stroke": "$accent",
+                  "strokeWidth": 2,
+                  "strokeAlignment": "outer"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "B90oo",
+                  "name": "Sw",
+                  "fill": "#FFFFFF",
+                  "width": 40,
+                  "height": 40,
+                  "stroke": "#00000000",
+                  "strokeWidth": 2,
+                  "strokeAlignment": "outer"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "X2jQv1",
+                  "name": "Sw",
+                  "fill": "#FF5A5A",
+                  "width": 40,
+                  "height": 40,
+                  "stroke": "#00000000",
+                  "strokeWidth": 2,
+                  "strokeAlignment": "outer"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "FiYWr",
+                  "name": "Sw",
+                  "fill": "#FFD93B",
+                  "width": 40,
+                  "height": 40,
+                  "stroke": "#00000000",
+                  "strokeWidth": 2,
+                  "strokeAlignment": "outer"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "PBXJx",
+                  "name": "Sw",
+                  "fill": "#5AC8FA",
+                  "width": 40,
+                  "height": 40,
+                  "stroke": "#00000000",
+                  "strokeWidth": 2,
+                  "strokeAlignment": "outer"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "EZgHg",
+                  "name": "Sw",
+                  "fill": "#AF8CFF",
+                  "width": 40,
+                  "height": 40,
+                  "stroke": "#00000000",
+                  "strokeWidth": 2,
+                  "strokeAlignment": "outer"
+                },
+                {
+                  "type": "frame",
+                  "id": "eKLoi",
+                  "name": "Custom",
+                  "width": 40,
+                  "height": 40,
+                  "fill": "$surface-2",
+                  "cornerRadius": 20,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "YRHRN",
+                      "name": "Add",
+                      "width": 20,
+                      "height": 20,
+                      "icon": "palette",
+                      "library": "Material Symbols Rounded",
+                      "fill": "$text-2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Lwf9o",
+              "name": "Controls",
+              "width": "fill_container",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "OUvGD",
+                  "name": "Power",
+                  "width": "fill_container",
+                  "fill": "$accent-dim",
+                  "cornerRadius": 18,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "sHV28",
+                      "name": "CI",
+                      "width": 24,
+                      "height": 24,
+                      "icon": "power_settings_new",
+                      "library": "Material Symbols Rounded",
+                      "fill": "$accent"
+                    },
+                    {
+                      "type": "text",
+                      "id": "db7VP",
+                      "name": "CL",
+                      "fill": "$accent",
+                      "content": "Power",
+                      "fontFamily": "$font-body",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "gy2nB",
+                  "name": "Timer",
+                  "width": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 18,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "seWvX",
+                      "name": "CI",
+                      "width": 24,
+                      "height": 24,
+                      "icon": "schedule",
+                      "library": "Material Symbols Rounded",
+                      "fill": "$text"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ea7E8",
+                      "name": "CL",
+                      "fill": "$text-2",
+                      "content": "Timer",
+                      "fontFamily": "$font-body",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "hmXKm",
+                  "name": "Favorite",
+                  "width": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 18,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "K532n",
+                      "name": "CI",
+                      "width": 24,
+                      "height": 24,
+                      "icon": "star",
+                      "library": "Material Symbols Rounded",
+                      "fill": "$text"
+                    },
+                    {
+                      "type": "text",
+                      "id": "l4ntv",
+                      "name": "CL",
+                      "fill": "$text-2",
+                      "content": "Favorite",
+                      "fontFamily": "$font-body",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "accent": {
+      "type": "color",
+      "value": "#FF9F0A"
+    },
+    "accent-dim": {
+      "type": "color",
+      "value": "#3A2B11"
+    },
+    "bg": {
+      "type": "color",
+      "value": "#0C0D11"
+    },
+    "border": {
+      "type": "color",
+      "value": "#272A33"
+    },
+    "danger": {
+      "type": "color",
+      "value": "#FF453A"
+    },
+    "danger-dim": {
+      "type": "color",
+      "value": "#3A1714"
+    },
+    "font-body": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "font-data": {
+      "type": "string",
+      "value": "Geist Mono"
+    },
+    "font-head": {
+      "type": "string",
+      "value": "Geist"
+    },
+    "ha": {
+      "type": "color",
+      "value": "#18BCF2"
+    },
+    "ha-dim": {
+      "type": "color",
+      "value": "#0E2B36"
+    },
+    "homekit": {
+      "type": "color",
+      "value": "#34C759"
+    },
+    "nest": {
+      "type": "color",
+      "value": "#4285F4"
+    },
+    "on-accent": {
+      "type": "color",
+      "value": "#1A1206"
+    },
+    "success": {
+      "type": "color",
+      "value": "#32D74B"
+    },
+    "surface": {
+      "type": "color",
+      "value": "#16181F"
+    },
+    "surface-2": {
+      "type": "color",
+      "value": "#20232C"
+    },
+    "surface-3": {
+      "type": "color",
+      "value": "#2A2E38"
+    },
+    "text": {
+      "type": "color",
+      "value": "#F3F4F7"
+    },
+    "text-2": {
+      "type": "color",
+      "value": "#9CA1AC"
+    },
+    "text-muted": {
+      "type": "color",
+      "value": "#646A76"
+    }
+  }
+}
