@@ -1,0 +1,5 @@
+# Pencil design files are encrypted binaries; never apply line-ending or text conversion.
+*.pen binary
+
+# Let git normalize everything else.
+* text=auto
